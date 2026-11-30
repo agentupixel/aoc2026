@@ -2,12 +2,12 @@
 
 public class Day1 : IDay
 {
-    public object Part1(string input)
+    public object Part1()
     {
         throw new NotImplementedException();
     }
 
-    public object Part2(string input)
+    public object Part2()
     {
         throw new NotImplementedException();
     }

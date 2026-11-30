@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "AdventOfCode.Console",
+      "type": "dotnet",
+      "request": "launch",
+      "projectPath": "${workspaceFolder}/AdventOfCode.Console/AdventOfCode.Console.csproj"
+    }
+  ]
+}

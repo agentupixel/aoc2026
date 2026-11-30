@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="AdventOfCode.Console/AdventOfCode.Console.csproj" />
   <Project Path="AdventOfCode.Tests/AdventOfCode.Tests.csproj" />
   <Project Path="AdventOfCode/AdventOfCode.csproj" />
 </Solution>
