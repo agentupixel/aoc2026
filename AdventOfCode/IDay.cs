@@ -2,6 +2,6 @@
 
 public interface IDay
 {
-    object Part1(string input);
-    object Part2(string input);
+    object Part1(bool isSample);
+    object Part2(bool isSample);
 }
