@@ -6,12 +6,12 @@ public class Day1Tests
     [Test]
     public void Part1Test()
     {
-        Assert.Throws<NotImplementedException>(() => new Day1().Part1(true));
+        Assert.That(new Day1().Part1(true), Is.EqualTo(186276));
     }
 
     [Test]
     public void Part2Test()
     {
-        Assert.Throws<NotImplementedException>(() => new Day1().Part2(true));
+        Assert.That(new Day1().Part2(true), Is.EqualTo(193050));
     }
 }
