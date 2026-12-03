@@ -4,8 +4,8 @@ internal class Program
 {
     private static void Main(string[] args)
     {
-        Day1 day = new();
-        Console.WriteLine(day.Part2(false));
+        Day3 day = new();
+        Console.WriteLine(day.Part1(false));
         Console.Read();
     }
 }
